@@ -2,11 +2,9 @@
 
 ## Project Overview
 
-This project is a partial implementation of a Library
-Management System for CS 4376 Software Engineering.
+This project is a partial implementation of a Library Management System for CS 4376 Software Engineering.
 
-The implementation follows our initial object design,
-operation contracts, and GRASP design principles.
+The implementation follows our initial object design, operation contracts, and GRASP principles.
 
 ## Implemented Features
 
@@ -16,45 +14,40 @@ operation contracts, and GRASP design principles.
 - Reserve unavailable items
 - Check member eligibility
 - Calculate due dates and late fees
-- Handle invalid borrowing and returning requests
+- Handle invalid requests
 
-## Software Classes
+## GRASP Design Principles
 
-- LibraryController
-- MemberRegistry
-- Catalog
-- Item
-- ItemCopy
-- Member
-- BorrowingTransaction
-- Reservation
-- Main (demonstration program)
-
-## GRASP Principles
-
-- Controller: LibraryController coordinates operations.
-- Creator: Member creates borrowing transactions.
-- Creator: Item creates reservations.
-- Information Expert: Domain classes manage their own data.
-- Low Coupling: Responsibilities are delegated.
+- Controller: LibraryController coordinates system operations.
+- Creator: Member creates borrowing transactions, and Item creates reservations.
+- Information Expert: Each class manages its own information.
+- Low Coupling: Responsibilities are delegated to appropriate classes.
 - High Cohesion: Each class has a specific responsibility.
 
 ## How to Run
 
-Requires Java 17 or later.
+Java 17 or later is recommended.
 
-```bash
-javac -d out src/*.java
-java -cp out Main
-```
+Compile:
+    javac -d out src/*.java
+
+Execute:
+    java -cp out Main
 
 ## Testing Results
 
-GitHub Actions successfully compiled and executed
-the Java implementation.
+The program was successfully compiled and executed using GitHub Actions.
 
-All eight demonstration scenarios produced the
-expected output.
+All eight demonstration scenarios produced the expected output:
+
+1. Search catalog
+2. Borrow item
+3. Borrow unavailable item
+4. Reserve item
+5. Return item
+6. Borrow reserved item
+7. Invalid member
+8. Invalid return
 
 ## Implementation Assumptions
 
@@ -64,17 +57,11 @@ expected output.
 
 ## Limitations
 
-The system uses in-memory storage instead of a database.
-A graphical user interface and complete membership
-registration are outside the scope of this implementation.
+The implementation uses in-memory storage.
+Database integration, a graphical user interface, and complete membership registration are outside the current scope.
 
-Overdue fee calculations and complex reservation scenarios
-require additional testing. The current demonstration
-does not use automated assertions.
+The demonstration uses printed results rather than automated assertions. Overdue fees and complex reservation scenarios require additional testing.
 
 ## AI Usage Disclosure
 
-ChatGPT was used to generate and explain the Java
-implementation and assist with project documentation.
-The code was uploaded to GitHub and executed using
-GitHub Actions.
+ChatGPT was used to generate and explain the Java implementation and assist with documentation. The implementation was uploaded and executed using GitHub Actions.
