@@ -62,6 +62,4 @@ Database integration, a graphical user interface, and complete membership regist
 
 The demonstration uses printed results rather than automated assertions. Overdue fees and complex reservation scenarios require additional testing.
 
-## AI Usage Disclosure
 
-ChatGPT was used to generate and explain the Java implementation and assist with documentation. The implementation was uploaded and executed using GitHub Actions.
